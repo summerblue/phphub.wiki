@@ -59,7 +59,10 @@
 
 ### 命令行下下载速度太慢的话可以利用工具下载以下链接加速. 
 
-> https://vagrantcloud.com/laravel/homestead/version/8/provider/virtualbox.box 
+> https://atlas.hashicorp.com/laravel/boxes/homestead/versions/0.2.7/providers/virtualbox.box
+
+留意链接中的`0.2.7`，这是homestead box的版本号,修改url中版本号可以下载不同版本的homestead box.
+
 
 下载后执行以下命令, 注意修改 `/path/to/virtualbox.box` 为正确的 path.
 
