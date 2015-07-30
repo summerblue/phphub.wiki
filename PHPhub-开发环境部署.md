@@ -70,7 +70,12 @@
 在文件夹 `phphub.org` 下克隆 homestead 项目到本地
 
 	git clone https://github.com/laravel/homestead.git Homestead
-	
+
+克隆完成之后，在Homestead文件夹中执行 `bash init.sh` 命令来生成 Homestead.yaml 配置文件
+
+Homestead.yaml文件位于你的 `~/.homestead` 文件夹
+
+
 ### 修改 homestead 的配置
 
 根据你的情况修改 Homestead 项目里面文件 Homestead.yaml , 类似以下
