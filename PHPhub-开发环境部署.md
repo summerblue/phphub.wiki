@@ -139,6 +139,8 @@ Homestead.yaml文件位于你的 `~/.homestead` 文件夹
 	
 浏览器访问 [http://phphub.app:8000/](http://phphub.app:8000/) .
 
+`注：此时通过浏览器访问并不能看到网站运行,先完成下面的环境配置和assets management在进行访问`
+
 至此, 成功安装.
 
 ### 其他配置
@@ -236,7 +238,7 @@ vm 下命令行链接, 密码为 `secret`
 关于 vm 里面其他服务的 port 信息请见 [文档](http://laravel.com/docs/homestead#ports) 
 
 
-## 安装 phphub
+## 配置运行环境
 
 
 ### 安装依赖包
