@@ -318,10 +318,10 @@ All the template are put into `app\view` folder:
 * Subfolder `partials` use for decomposition a big template into more readable , more clean code;
 
 
-## Git Version control
+## Git Version Control
 
 ### The reason for removing `.gitignore` from  `composer.lock`
 
-1. Sometimes, when you do a `composer update`, some package update to a newer version, and sadly, it break the code, it is a good idea to know what package just got update, then may be, you can do a quick fix by specify the last working version in the `composer.json` file.
+1. Sometimes, when you do a `composer update`, some package update to a newer version, and sadly, it breaks the code. In this situation, it helps to know what package was updated, maybe you can do a quick fix by specifying the last working version in the `composer.json` file.
 
-2. Offen time, it is a good idea to make sure that the production code, is mirror to the development code, by adding the `composer.lock` file, you can use the `composer install` command the make sure production code using the same package version as the local development one.
+2. Often time, it is a good idea to make sure that the production code is the same as the development code, by adding the `composer.lock` file, you can use the `composer install` command the make sure that the production code uses the same package version as the local development one.
