@@ -139,7 +139,7 @@ Homestead.yaml文件位于你的 `~/.homestead` 文件夹
 	
 浏览器访问 [http://phphub.app:8000/](http://phphub.app:8000/) .
 
-`注：此时通过浏览器访问并不能看到网站运行,先完成下面的环境配置和assets management在进行访问`
+`注：此时通过浏览器访问并不能看到网站运行,先完成下面的环境和数据库配置和assets management在进行访问`
 
 至此, 成功安装.
 
@@ -257,6 +257,7 @@ vm 下执行以下命令
 	cd ~/phphub
 	php artisan migrate --seed 
 
+`注:使用php artisan migrate --seed会使用假数据填充网站,省略 --seed 使用php artisan migrate可以生成无数据的网站`
 
 ### codeception 与 BDD 
 
