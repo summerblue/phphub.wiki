@@ -49,27 +49,28 @@ Clone `Homestead` project into the `phphub.org` folder:
 In the `Homestead` folder we just cloned, there is file named `Homestead.yaml` , it is quite Self-explanatory, change it acording to your situation: 
  
 
-	---
-	ip: "192.168.10.10"
-	memory: 2048
-	cpus: 1
+```YAML
+ip: "192.168.10.10"
+memory: 2048
+cpus: 1
 
-	authorize: /Users/charliejade/.ssh/id_rsa.pub
+authorize: /Users/charliejade/.ssh/id_rsa.pub
 
-	keys:
-	    - /Users/charliejade/.ssh/id_rsa
+keys:
+    - /Users/charliejade/.ssh/id_rsa
 
-	folders:
-	    - map: /Users/charliejade/Projects/phphub.org/phphub
-	      to: /home/vagrant/phphub
+folders:
+    - map: /Users/charliejade/Projects/phphub.org/phphub
+      to: /home/vagrant/phphub
 
-	sites:
-	    - map: phphub.app
-	      to: /home/vagrant/phphub/public
+sites:
+    - map: phphub.app
+      to: /home/vagrant/phphub/public
 
-	variables:
-	    - key: APP_ENV
-	      value: local
+variables:
+    - key: APP_ENV
+      value: local
+```
 
 
 ### Config the `hosts` file
@@ -170,27 +171,31 @@ But we want to create our own `phphub`:
 
 We will make use of this function by changing the  `app/config/database.php` file like following:
 
-	'mysql' => array(
-		'driver'    => 'mysql',
-		'host'      => getenv('DB_HOST'),
-		'database'  => getenv('DB_NAME'),
-		'username'  => getenv('DB_USERNAME'),
-		'password'  => getenv('DB_PASSWORD'),
-		'charset'   => 'utf8',
-		'collation' => 'utf8_unicode_ci',
-		'prefix'    => '',
-	),
+```php
+'mysql' => array(
+	'driver'    => 'mysql',
+	'host'      => getenv('DB_HOST'),
+	'database'  => getenv('DB_NAME'),
+	'username'  => getenv('DB_USERNAME'),
+	'password'  => getenv('DB_PASSWORD'),
+	'charset'   => 'utf8',
+	'collation' => 'utf8_unicode_ci',
+	'prefix'    => '',
+),
+```
 
 In the project root folder, create a `.env.local.php` file, see the `env.example.php` for reference:
 
-	<?php
+```php
+<?php
 
-	return [
-		'DB_HOST'     => 'localhost',
-		'DB_NAME'     => 'phphub',
-		'DB_USERNAME' => 'homestead',
-		'DB_PASSWORD' => 'secret',
-	];
+return [
+	'DB_HOST'     => 'localhost',
+	'DB_NAME'     => 'phphub',
+	'DB_USERNAME' => 'homestead',
+	'DB_PASSWORD' => 'secret',
+];
+```
 
 
 本机连接 vm 里面的 mysql 方法是: 
